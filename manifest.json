@@ -1,0 +1,10 @@
+{
+  "name": "Daily Bloom",
+  "short_name": "Daily Bloom",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f3ef",
+  "theme_color": "#f8f1ed",
+  "description": "A gentle daily planner with a focus timer, habits and daily inspiration."
+}
